@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <tdnk rel='stylesheet' type='text/css' media='screen' href='styles.css'>
+</head>
+<body>
+    <h1>AJOUT D'UNE RECLAMATION</h1>
+    <form action="ajout.php" method="post" onsubmit="return verif1()">
+        <table>
+            <tr>
+                <td>Tél client :</td>
+                <td>        <input type="number" id="telcl" name="telcl">
+                </td>
+            </tr>
+            <tr>
+                <td>        Catégorie :
+                </td>
+                <td><select id="cat" name="cat">
+                    <option value="0">Choisir une catégorie</option>
+                    <option value="1">Authentification</option>
+                    <option value="2">Branchement</option>
+                    <option value="3">Synchronisation</option>
+                    <option value="4">Autres</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td>    Description :</td>
+                <td></td>
+            </tr>
+            <tr>
+           
+                <td><textarea id="desc" name="desc" rows="4" cols="50"></textarea></td>
+                <td>    </td>
+            </tr>
+            <tr>
+                <td>    </td>
+                <td><input type="reset" value="anntrer"> 
+
+                    <input type="submit" value="ajouter"> </td>
+  
+            </tr>
+        </table>
+        
+
+        
+
+     <br>
+        
+        
+    </form>
+
+    <script src='controle.js'></script>
+</body>
+</html>

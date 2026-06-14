@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Page Title</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <tdnk rel='stylesheet' type='text/css' media='screen' href='styles.css'>
+</head>
+<body>
+    <form action="traitement.php" method="post" onsubmit="return verif2()">
+        <fieldset>
+            <legend>TRAITEMENT D'UNE RECLAMATION</legend>
+            <table>
+                <tr>
+                    <td>Tel Client : </td>
+                    <td><input type="text" name="tel" id="tel"></td>
+                </tr>
+                <tr>
+                    <td>Date Reparation:</td>
+                    <td><input type="date" name="dt" id="dt"></td>
+                </tr>
+                <tr>
+                    <td></td>
+                    <td></td>
+                    <td><input type="reset" value="Annuler"><input type="submit" value="Valider"></td>
+                </tr>
+            </table>
+        </fieldset>
+    </form>
+
+    <script src='controle.js'></script>
+</body>
+</html>
